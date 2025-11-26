@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4d9b44750fc6b64f80d5ceffa5c8823, type: 3}
+  m_Name: Arma
+  m_EditorClassIdentifier: 
+  gunName: Arma
+  prefab: {fileID: 7177035992977901436, guid: 9decbb4cd81ee164c80dff42ac39f002, type: 3}
+  fireRate: 9
+  range: 50
+  magazineSize: 9
+  reloadTime: 2.4
+  damage: 100
+  hitMask:
+    serializedVersion: 2
+    m_Bits: 72
